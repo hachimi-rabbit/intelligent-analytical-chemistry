@@ -4,6 +4,7 @@
 
 ## 先看这些材料
 
+- **大论文：** [分析化学中的机器学习与模型泛化——基于 RRUFF 矿物拉曼光谱的分类及数据泄漏研究（Word）](resources/annual/2026-2027/student-reports/ch04/G04_分析化学中的机器学习与模型泛化.docx)
 - **课堂汇报：** [全量版PPT](resources/annual/2026-2027/student-reports/ch04/G04-Raman-Full-Report-new.pptx)，逐字讲稿与答辩准备在每页备注中。
 - **教材正文：** [第4章](docs/ch04.md)，全量实测案例在4.8.7节。
 - **代码与数据：** [全量代码与输出](code/ch04_exercises/rruff_full/)，方法见第4章4.8.7节。
